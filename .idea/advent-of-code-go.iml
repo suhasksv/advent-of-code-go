@@ -2,7 +2,7 @@
 <module type="WEB_MODULE" version="4">
   <component name="FacetManager">
     <facet type="Python" name="Python">
-      <configuration sdkName="Unknown" />
+      <configuration sdkName="" />
     </facet>
   </component>
   <component name="Go" enabled="true" />
@@ -16,7 +16,7 @@
       <excludeFolder url="file://$MODULE_DIR$/2023/day-01/day1/target" />
       <excludeFolder url="file://$MODULE_DIR$/2023/day-02/day-02/target" />
     </content>
-    <orderEntry type="jdk" jdkName="Python 3.10" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="Python 3.12 (advent-of-code-go)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="library" name="Dart SDK" level="project" />
   </component>

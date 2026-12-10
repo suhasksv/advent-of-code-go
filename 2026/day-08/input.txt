@@ -1,0 +1,3 @@
+Seed: bwqmgcjh
+Password start: 1334
+Password length: 16
